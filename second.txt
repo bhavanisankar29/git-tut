@@ -1,2 +1,2 @@
-HIIIII
+HELLO
 This is supposed to be in the merge conflict.
